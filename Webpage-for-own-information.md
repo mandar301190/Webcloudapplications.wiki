@@ -1,8 +1,7 @@
 In class Assignment
 
 Screenshots:-
-
-https://github.com/mandar301190/Webcloudapplications/blob/master/Information%20webpage/Documentation/Screenshot%20(164).png
+![](https://github.com/mandar301190/Webcloudapplications/blob/master/Information%20webpage/Documentation/Screenshot%20(164).png)
 
 This program shows implementation for webpage creation for pwn information. Webpage contains following information:-
 1. Image
