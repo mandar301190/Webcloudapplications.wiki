@@ -30,4 +30,6 @@ This is the local machine where user can clone the GitHub remote machine. To do 
 ![](https://github.com/mandar301190/Webcloudapplications/blob/master/Documentation/Screenshot%20(169).png)
 Once input files updated on local machine, you just have to commit to get uploaded on local machine. After committed, you have to fetch data and respective input files such as .html and screenshots can be visible on GitHub homepage as shown in fig. 
 
+![](https://github.com/mandar301190/Webcloudapplications/blob/master/Documentation/Screenshot%20(177).png)
 
+This page shows the result of Index.html page creation. All figures are clickable which will direct to respective screenshot.
