@@ -33,3 +33,7 @@ Once input files updated on local machine, you just have to commit to get upload
 ![](https://github.com/mandar301190/Webcloudapplications/blob/master/Documentation/Screenshot%20(177).png)
 
 This page shows the result of Index.html page creation. All figures are clickable which will direct to respective screenshot.
+
+
+Final Index.html page should display as follows
+![](https://github.com/mandar301190/Webcloudapplications/blob/master/Documentation/Screenshot%20(180).png)
