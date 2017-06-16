@@ -37,3 +37,4 @@ This page shows the result of Index.html page creation. All figures are clickabl
 
 Final Index.html page should display as follows
 ![](https://github.com/mandar301190/Webcloudapplications/blob/master/Documentation/Screenshot%20(180).png)
+![](https://github.com/mandar301190/Webcloudapplications/blob/master/Documentation/Screenshot%20(181).png)
