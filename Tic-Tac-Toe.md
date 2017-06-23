@@ -6,7 +6,7 @@ _Screenshots_:-
 * This code is and .html file which has been designed for 3X3 tic tac toe game. Either player can win of he can 3 consecutive **'X'** or **'O'** in a either vertical, horizontal or diagonal row. If any player makes that combination then it will be declared as **'Player won.'**
 
 ![](https://github.com/mandar301190/Webcloudapplications/blob/master/Tic%20Tac%20Toe/Documentation/2.png)
-
+* Above code is a .css file which is basically designed to define styling for game. The parameters such as colors of input mark sign such as **'X'** and **'O'**, Layout parameters, name of players, padding of pixels, margin definition etc. You can see how parameters has been assigned to design game application. 
 ![](https://github.com/mandar301190/Webcloudapplications/blob/master/Tic%20Tac%20Toe/Documentation/3.png)
 
 ![](https://github.com/mandar301190/Webcloudapplications/blob/master/Tic%20Tac%20Toe/Documentation/4.png)
