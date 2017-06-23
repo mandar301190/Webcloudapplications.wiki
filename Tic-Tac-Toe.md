@@ -3,6 +3,7 @@
 _Screenshots_:-
 
 ![](https://github.com/mandar301190/Webcloudapplications/blob/master/Tic%20Tac%20Toe/Documentation/1.png)
+* This code is and .html file which has been designed for 3X3 tic tac toe game. Either player can win of he can 3 consecutive **'X'** or **'O'** in a either vertical, horizontal or diagonal row. If any player makes that combination then it will be declared as **'Player won.'**
 
 ![](https://github.com/mandar301190/Webcloudapplications/blob/master/Tic%20Tac%20Toe/Documentation/2.png)
 
